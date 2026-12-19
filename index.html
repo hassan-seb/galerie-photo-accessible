@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Galerie photo interactive</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+    <div id="image">
+        Survolez ou sélectionnez une image ci-dessous pour l'afficher.
+    </div>
+
+    <div class="thumbnails">
+        <img class="preview" alt="Montagnes au lever du soleil" src="https://picsum.photos/id/1018/600/400"
+            onmouseover="upDate(this)" onmouseout="unDo()">
+        <img class="preview" alt="Forêt brumeuse" src="https://picsum.photos/id/1043/600/400" onmouseover="upDate(this)"
+            onmouseout="unDo()">
+        <img class="preview" alt="Côte rocheuse" src="https://picsum.photos/id/1015/600/400" onmouseover="upDate(this)"
+            onmouseout="unDo()">
+    </div>
+
+    <script src="gallery.js"></script>
+</body>
+
+</html>
